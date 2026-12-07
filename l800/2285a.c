@@ -1,17 +1,13 @@
 #include <stdio.h>
-
-bool is_composite() {
-    
-
-}
-
 int main() {
-    short t; scanf("%d", &t);
-    short n; scanf("%d", &n);
-    short p[n];
+    short n; scanf("%hu", &n);
 
-    for (int i = 1; i < n + 1; i++) {
-        printf("%d", i);
+    if (n < 4) {
+        printf("-1\n");
+    } else {
+        for(int i = 5; i <= n; i++) {
+            printf("%hu ");
+        } printf("\n");
     }
 
 	return 0;
