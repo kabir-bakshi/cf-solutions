@@ -15,13 +15,12 @@ int main() {
 
     while (t--) {
         cin >> a >> b;
-            for (int i = 1; true; i++) {
-                if (pow(3, i) * a > pow(2, i) * b) {
-                    cout << i;
-                    break;
-                }
+        for (int i = 1; true; i++) {
+            if (pow(3, i) * a > pow(2, i) * b) {
+                cout << i; break;
             }
-    }
+        }
+}
 
     return 0;
 }
